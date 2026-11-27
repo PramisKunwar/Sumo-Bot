@@ -1,51 +1,36 @@
-# 🤖 5lbs Wedge Sumo Bot
+# 5lbs Wedge Sumo Bot
 
 ![5lbs Sumo Bot](https://media.printables.com/media/prints/1898676/rich_content/74e3989b-6a4d-488f-b5dc-06f7d1c23a19/5lbs_sumo_bot_1.png)
 
-## 💡 What is this?
+## Overview
 
-This is my **5lbs 3D-printable Wedge Sumo Bot**, designed entirely in **Autodesk Fusion 360**.
+This project presents a 5lb 3D-printable wedge sumo robot, designed entirely in Autodesk Fusion 360. The robot features a 30-degree inclined front wedge, engineered to get underneath opponents and push them out of the sumo ring.
 
-The main feature of this robot is its **30-degree inclined front wedge**, which is designed to get underneath an opponent and push it out of the sumo ring.
+The electronics system consists of an Arduino Uno, an L293D motor driver shield, two TT gear motors, and a 2S Li-ion battery pack. This compact pushing robot is designed for sumo competitions.
 
-For the electronics, I'm using an Arduino Uno with an L293D motor driver shield, two TT gear motors, and a 2S Li-ion battery pack.
+## Project Motivation
 
-Basically, it's a small pushing robot built for sumo competitions! 🥊
+The primary objective was to develop a functional combat robot while advancing mechanical design and CAD proficiency. Rather than following existing tutorials, the goal was to design a complete system from scratch, understand component integration, and learn through iterative building and testing.
 
-## 🎯 Why I Made It
+Key objectives included:
 
-Honestly, I wanted to build a simple combat robot to improve my mechanical design and CAD skills.
+- Developing advanced Fusion 360 skills
+- Designing a functional robot chassis
+- Understanding motor placement and mechanical integration
+- Experimenting with wedge geometry and pushing mechanisms
+- Building a platform capable of competing in sumo competitions
 
-I've always been interested in robotics, especially the mechanical side of things. Instead of just watching tutorials, I wanted to design something myself, understand how each component fits together, and learn through actual building.
+## Design Process
 
-This is still a work in progress, and I'm learning something new with every design change and test run.
+The chassis was designed in Fusion 360, beginning with the bottom platform and mounting positions for motors and electronics. 3D models of the TT motors, wheels, Arduino Uno, and L293D motor driver shield were imported to verify fitment and spatial constraints.
 
-My main goals were:
-- Improve my Fusion 360 skills.
-- Learn how to design a functional robot chassis.
-- Understand motor placement and mechanical integration.
-- Experiment with wedge geometry and pushing mechanisms.
-- Build something that can eventually compete in a sumo competition.
+The side structures were created by sketching around the motor area and extruding to form a box-like chassis. After completing one side, the front wedge was designed with a 30-degree inclination and mirrored to create the opposite side.
 
-## 🛠️ How I Designed It
-
-I started by designing the chassis in Fusion 360.
-
-First, I created the bottom platform and added the mounting positions for the motors and electronics. Then, I imported the 3D models of the TT motors, wheels, Arduino Uno, and L293D motor driver shield to check how everything would fit inside the robot.
-
-After that, I started working on the side structures.
-
-I created a sketch around the motor area and extruded it to form a box-like chassis. Once one side was completed, I designed the front wedge with a **30-degree inclination** and used the mirror feature to create the opposite side.
-
-Finally, I created another sketch on the top and designed the top plate to cover the electronics and complete the chassis.
-
-And that's how the basic design came together! :)
+A final sketch on the top surface defined the top plate, which covers the electronics and completes the chassis assembly.
 
 ---
 
-## 🔩 Assembly Guide
-
-Ready to build your own 5lbs Wedge Sumo Bot? Follow these steps.
+## Assembly Guide
 
 ### Step 1: Print the Chassis and Top Plate
 
@@ -53,72 +38,65 @@ Ready to build your own 5lbs Wedge Sumo Bot? Follow these steps.
 
 ![Sumo Bot Top Plate](https://media.printables.com/media/prints/1898676/rich_content/ccac7798-5a7d-4681-859d-ee3d778aeebe/5lbs_sumo_bot_top.png)
 
-- 3D-print both the main chassis and the top plate.
-- Clean up any leftover printing material.
-- Check that all mounting holes and standoffs are clear.
-- Make sure the motor mounting positions are properly aligned.
+- 3D-print both the main chassis and the top plate
+- Remove any residual printing material
+- Verify that all mounting holes and standoffs are clear
+- Confirm motor mounting positions are properly aligned
 
 ### Step 2: Install the TT Motors
 
-- Take the two TT gear motors.
-- Mount one motor on each side of the chassis.
-- Secure them using screws.
-- Attach the wheels to both motor shafts.
-- Make sure both wheels rotate freely.
+- Position the two TT gear motors
+- Mount one motor on each side of the chassis
+- Secure them using screws
+- Attach the wheels to both motor shafts
+- Verify that both wheels rotate freely
 
 ### Step 3: Mount the Arduino Uno
 
-- Place the Arduino Uno onto the chassis standoffs.
-- Align the USB port with the opening on the side of the chassis.
-- Secure the board properly.
+- Position the Arduino Uno onto the chassis standoffs
+- Align the USB port with the opening on the side of the chassis
+- Secure the board in place
 
 ### Step 4: Install the Motor Driver Shield
 
-- Place the L293D motor driver shield on top of the Arduino Uno.
-- Make sure all the pins are correctly aligned.
-- Press it down carefully to establish a proper connection.
+- Place the L293D motor driver shield on top of the Arduino Uno
+- Verify that all pins are correctly aligned
+- Press down carefully to establish a proper connection
 
 ### Step 5: Connect the Electronics
 
-Now it's time to connect everything!
+- Connect both TT motors to the L293D motor driver shield
+- Connect the 2S battery pack to the power input
+- Connect the main power switch
+- Organize the wires inside the chassis
+- Verify polarity and all connections before powering on
 
-- Connect both TT motors to the L293D motor driver shield.
-- Connect the 2S battery pack to the power input.
-- Connect the main power switch.
-- Organize the wires inside the chassis.
-- Double-check the polarity and connections before powering it on.
+### Step 6: Upload the Firmware
 
-### Step 6: Upload Your Code
-
-- Connect the Arduino Uno to your computer using a USB cable.
-- Upload your Arduino program.
-- Configure the motor control pins according to your wiring.
-- Once the code is uploaded, disconnect the USB cable and prepare for testing.
-
-**The coding part is yours!** 🚀
+- Connect the Arduino Uno to a computer using a USB cable
+- Upload the Arduino program
+- Configure the motor control pins according to the wiring
+- Once uploaded, disconnect the USB cable and prepare for testing
 
 ### Step 7: Final Assembly and Testing
 
-- Place the top plate onto the chassis.
-- Secure it using screws.
-- Check that all wires are properly organized and nothing interferes with the wheels.
-- Turn on the robot and test its movements.
+- Place the top plate onto the chassis
+- Secure it using screws
+- Verify that all wires are properly organized and do not interfere with the wheels
+- Power on the robot and test its movements
 
-Test the following:
+Verify the following:
+
 - Forward movement
 - Reverse movement
 - Left and right turns
-- Both motors working correctly
-
-And that's it! Your 5lbs Wedge Sumo Bot is ready for its first test run! 🏁
+- Both motors operating correctly
 
 ---
 
-## 🎥 Build Process & Hack Club Lapse
+## Build Documentation
 
-I documented different stages of designing and developing this robot through Hack Club Lapse.
-
-Here are the timelapses showing my progress:
+The design and development stages were documented through Hack Club Lapse:
 
 1. [Lapse 01 – Chassis Design](https://lapse.hackclub.com/timelapse/vRrmqsZk0L2p)
 2. [Lapse 02 – CAD Development](https://lapse.hackclub.com/timelapse/3IX6yTGoMGY-)
@@ -126,28 +104,23 @@ Here are the timelapses showing my progress:
 
 ---
 
-## 🔮 Future Improvements
+## Future Development
 
-This is just the beginning of the project. There are still many things I want to improve.
+Planned improvements include:
 
-My future plans include:
+- Refining the front wedge design for enhanced pushing performance
+- Reducing unnecessary weight while maintaining chassis structural integrity
+- Improving the motor mounting system
+- Implementing a more robust battery management and power distribution system
+- Experimenting with alternative wheel designs and traction characteristics
+- Testing the robot in a competitive sumo arena and iterating based on performance data
 
-- Improve the front wedge design for better pushing performance.
-- Reduce unnecessary weight while maintaining chassis strength.
-- Improve the motor mounting system.
-- Add a better battery management and power distribution system.
-- Experiment with different wheel designs and traction.
-- Test the robot in an actual sumo arena and make improvements based on its performance.
-
-I also want to keep experimenting with the mechanical design until I get a reliable and competition-ready sumo bot.
+The objective is to continue refining the mechanical design until a reliable, competition-ready sumo robot is achieved.
 
 ---
 
-## ❤️ Final Thoughts
+## Conclusion
 
-This project helped me understand how to design a complete robot chassis and fit real-world electronic components into a mechanical design.
+This project provided practical experience in designing a complete robot chassis and integrating real-world electronic components within a mechanical design. The platform serves as a foundation for continued experimentation and iterative improvement.
 
-It's not perfect yet, but that's the whole point of building things — experimenting, making mistakes, improving, and learning along the way.
-
-**Designed in Autodesk Fusion 360. Built for learning, experimenting, and pushing things around!** 🤖🥊
-
+**Designed in Autodesk Fusion 360. Built for learning, experimentation, and competitive performance.**
